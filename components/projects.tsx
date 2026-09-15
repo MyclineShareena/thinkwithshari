@@ -18,7 +18,7 @@ const projects: Project[] = [
     title: "Conversational Labor Analytics Assistant",
     year: "2026",
     description:
-      "Built during my Data Science Internship at Ascension's Data Science Institute. Authored a governed semantic layer in dbt MetricFlow defining 560+ business metrics, then integrated a Gemini-based agent (Google ADK) against it so every answer compiles to governed BigQuery SQL rather than model-generated guesses. Designed the guardrails and data-integrity rules that eliminated fabricated numbers, validated to exact match against existing Tableau reporting. Built the Streamlit frontend delivering charts, executive summaries, and CSV export — cutting ad-hoc answer time from hours to under 30 seconds across 9 markets.",
+      "Built during my Data Science Internship at Ascension's Data Science Institute. Authored a governed semantic layer in dbt MetricFlow defining 560+ business metrics, then integrated a Gemini-based agent (Google ADK) against it so answers compile to governed BigQuery SQL rather than model guesses. Designed the guardrails that eliminated fabricated numbers, validated to exact match against existing Tableau reporting. Built the Streamlit frontend delivering charts, summaries, and CSV export — cutting answer time from hours to under 30 seconds across 9 markets.",
     tags: ["dbt MetricFlow", "BigQuery", "Google ADK", "Gemini", "FastAPI", "Streamlit", "Altair"],
     href: null,
     image: null,
