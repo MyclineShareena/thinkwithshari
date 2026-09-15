@@ -2,7 +2,29 @@
 
 import Image from "next/image"
 
-const projects = [
+type Project = {
+  title: string
+  year: string
+  description: string
+  tags: string[]
+  href: string | null
+  image: string | null
+  live: string | null
+  badge?: string
+}
+
+const projects: Project[] = [
+  {
+    title: "Conversational Labor Analytics Assistant",
+    year: "2026",
+    description:
+      "Built during my Data Science Internship at Ascension's Data Science Institute. Authored a governed semantic layer in dbt MetricFlow defining 560+ business metrics across 45 base metrics, then integrated a Gemini-based agent (Google ADK) against it so every answer compiles to governed BigQuery SQL instead of model-generated guesses. Designed the system-prompt guardrails and data-integrity rules that eliminated fabricated numbers — validated to exact match against existing Tableau reporting on FTE, hourly-rate, and variance metrics. Built the Streamlit frontend delivering charts, executive summaries, and CSV export, cutting ad-hoc answer time from hours to under 30 seconds across 9 markets.",
+    tags: ["dbt MetricFlow", "BigQuery", "Google ADK", "Gemini", "FastAPI", "Streamlit", "Altair"],
+    href: null,
+    image: null,
+    live: null,
+    badge: "Internship · Ascension (ADSi)",
+  },
   {
     title: "Prompt2Mesh",
     year: "2025",
@@ -51,23 +73,38 @@ const projects = [
 ]
 
 function ProjectCard({
-  title, year, description, tags, href, image, live,
-}: {
-  title: string; year: string; description: string; tags: string[]; href: string; image: string; live: string | null
-}) {
+  title, year, description, tags, href, image, live, badge,
+}: Project) {
   return (
     <div className="bg-[#0A2342] border-t-[3px] border-[#00B4D8] rounded-lg overflow-hidden flex flex-col h-full transition-transform duration-200 hover:-translate-y-1">
       <div className="w-full h-48 relative overflow-hidden bg-[#1B2A3B]">
-        <Image
-          src={image}
-          alt={title}
-          fill
-          className="object-cover object-top"
-          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-          unoptimized={image.endsWith(".gif")}
-        />
+        {image ? (
+          <Image
+            src={image}
+            alt={title}
+            fill
+            className="object-cover object-top"
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            unoptimized={image.endsWith(".gif")}
+          />
+        ) : (
+          <div className="w-full h-full flex flex-col items-center justify-center px-6 text-center bg-gradient-to-br from-[#0A2342] to-[#1B2A3B]">
+            <span className="font-heading font-bold text-[32px] text-[#00B4D8] leading-none">560+</span>
+            <span className="font-body text-[12px] text-[#F5F0E8]/60 mt-2 uppercase tracking-[0.12em]">
+              governed metrics
+            </span>
+            <span className="font-body text-[11px] text-[#F4A261] mt-3">
+              9 markets · &lt;30s answers
+            </span>
+          </div>
+        )}
       </div>
       <div className="p-7 flex flex-col flex-grow">
+        {badge && (
+          <span className="font-body text-[11px] text-[#00B4D8] uppercase tracking-[0.1em] mb-2">
+            {badge}
+          </span>
+        )}
         <div className="flex items-center justify-between mb-1">
           <h3 className="font-heading font-bold text-[18px] text-[#F5F0E8]">{title}</h3>
           <span className="font-body text-[12px] text-[#F5F0E8]/40">{year}</span>
@@ -81,10 +118,16 @@ function ProjectCard({
           ))}
         </div>
         <div className="flex items-center gap-4 mt-auto">
-          <a href={href} target="_blank" rel="noopener noreferrer"
-            className="font-body font-medium text-[14px] text-[#00B4D8] hover:underline transition-all duration-200">
-            GitHub →
-          </a>
+          {href ? (
+            <a href={href} target="_blank" rel="noopener noreferrer"
+              className="font-body font-medium text-[14px] text-[#00B4D8] hover:underline transition-all duration-200">
+              GitHub →
+            </a>
+          ) : (
+            <span className="font-body text-[13px] text-[#F5F0E8]/40 italic">
+              Private repository
+            </span>
+          )}
           {live && (
             <a href={live} target="_blank" rel="noopener noreferrer"
               className="font-body font-medium text-[14px] text-[#F4A261] hover:underline transition-all duration-200">

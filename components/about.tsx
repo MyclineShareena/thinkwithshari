@@ -1,9 +1,9 @@
 import Image from "next/image"
 
 const skills = [
-  "Python", "AWS", "Databricks", "LangGraph", "FastAPI", "Docker",
-  "Kubernetes", "Pinecone", "OpenAI API", "SQL", "Apache Airflow",
-  "Azure", "Streamlit", "Java", "LangChain", "Anthropic API",
+  "Python", "AWS", "GCP", "BigQuery", "dbt MetricFlow", "Databricks",
+  "LangGraph", "Google ADK", "FastAPI", "Docker", "Kubernetes", "Pinecone",
+  "OpenAI API", "Anthropic API", "SQL", "Apache Airflow", "Streamlit", "Java",
 ]
 
 export function About() {
@@ -30,10 +30,13 @@ export function About() {
           </div>
           <div className="lg:w-[50%]">
             <p className="font-body font-normal text-[16px] md:text-[17px] leading-[1.8]" style={{ color: "#0A2342" }}>
-              {"I'm MyclineShareena, an MS Information Systems student at Northeastern University graduating May 2027 and an AI Engineer who designs and ships production-grade intelligent systems. Before my MS, I spent 1.5 years as a Data Analyst at BankBazaar, building ETL pipelines and automation workflows for India's largest financial marketplace. I own the full stack: orchestration, pipeline, deployment."}
+              {"I'm MyclineShareena, an MS Information Systems student at Northeastern University graduating December 2026 and an AI Engineer who designs and ships production-grade intelligent systems. Before my MS, I spent 1.5 years as a Data Analyst at BankBazaar, building ETL pipelines and automation workflows for India's largest financial marketplace. I own the full stack: orchestration, pipeline, deployment."}
             </p>
             <p className="font-body font-normal text-[16px] md:text-[17px] leading-[1.8] mt-4" style={{ color: "#0A2342" }}>
-              {"I started in electronics engineering in Chennai and followed the signal wherever it pointed toward systems that could think rather than just process. That path led me to LangGraph, multi-agent orchestration, and building tools that close the gap between raw data and useful decisions. I'm interning at Ascension Health's Data Science Institute starting May 2026."}
+              {"I started in electronics engineering in Chennai and followed the signal wherever it pointed toward systems that could think rather than just process. That path led me to LangGraph, multi-agent orchestration, semantic layers, and building tools that close the gap between raw data and useful decisions. Most recently I was a Data Science Intern at Ascension's Data Science Institute, where I built a governed semantic layer and the AI guardrails that keep a conversational analytics assistant grounded in real numbers."}
+            </p>
+            <p className="font-body font-normal text-[16px] md:text-[17px] leading-[1.8] mt-4" style={{ color: "#0A2342" }}>
+              {"I'm currently seeking full-time Data Science, AI Engineering, and Data Engineering roles starting January 2027."}
             </p>
           </div>
           <div className="lg:w-[30%]">
