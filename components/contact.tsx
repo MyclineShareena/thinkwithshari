@@ -4,7 +4,7 @@ const contactLinks = [
   {
     icon: Linkedin,
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/mycline-shareena-j/",
+    href: "https://www.linkedin.com/in/mycline-shareena/",
   },
   {
     icon: Github,

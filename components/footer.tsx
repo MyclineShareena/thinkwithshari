@@ -15,7 +15,7 @@ export function Footer() {
             Substack
           </a>
           <a
-            href="https://www.linkedin.com/in/mycline-shareena-j/"
+            href="https://www.linkedin.com/in/mycline-shareena/"
             target="_blank"
             rel="noopener noreferrer"
             className="font-body text-[13px] text-[#00B4D8] hover:opacity-75 transition-opacity"
