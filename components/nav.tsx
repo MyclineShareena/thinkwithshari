@@ -12,7 +12,7 @@ const navLinks = [
 
 const socialLinks = [
   { href: "https://myclineshareena.substack.com", label: "Substack" },
-  { href: "https://www.linkedin.com/in/mycline-shareena-j-9b8128168/", label: "LinkedIn" },
+  { href: "https://www.linkedin.com/in/mycline-shareena-j/", label: "LinkedIn" },
 ]
 
 export function Nav() {
