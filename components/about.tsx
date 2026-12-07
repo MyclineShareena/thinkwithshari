@@ -1,9 +1,10 @@
 import Image from "next/image"
 
 const skills = [
-  "Python", "AWS", "GCP", "BigQuery", "dbt MetricFlow", "Databricks",
-  "LangGraph", "Google ADK", "FastAPI", "Docker", "Kubernetes", "Pinecone",
-  "OpenAI API", "Anthropic API", "SQL", "Apache Airflow", "Streamlit", "Java",
+  "Python", "SQL", "AWS", "GCP", "Snowflake", "BigQuery", "Databricks",
+  "dbt", "Apache Airflow", "LangGraph", "MCP", "Google ADK", "Claude / Claude Code",
+  "OpenAI API", "Anthropic API", "FastAPI", "Docker", "Kubernetes", "Terraform",
+  "Pinecone", "Streamlit", "Java",
 ]
 
 export function About() {
@@ -30,7 +31,7 @@ export function About() {
           </div>
           <div className="lg:w-[50%]">
             <p className="font-body font-normal text-[16px] md:text-[17px] leading-[1.8]" style={{ color: "#0A2342" }}>
-              {"I'm MyclineShareena, an MS Information Systems student at Northeastern University graduating December 2026 and an AI Engineer who designs and ships production-grade intelligent systems. Before my MS, I spent 1.5 years as a Data Analyst at BankBazaar, building ETL pipelines and automation workflows for India's largest financial marketplace. I own the full stack: orchestration, pipeline, deployment."}
+              {"I'm MyclineShareena, an MS Information Systems student at Northeastern University graduating December 2026 and an AI Engineer who designs and ships production-grade intelligent systems. Before my MS, I spent nearly 2 years as a Data Analyst at BankBazaar, building ETL pipelines and automation workflows for India's largest financial marketplace. I own the full stack: orchestration, pipeline, deployment."}
             </p>
             <p className="font-body font-normal text-[16px] md:text-[17px] leading-[1.8] mt-4" style={{ color: "#0A2342" }}>
               {"I started in electronics engineering in Chennai and followed the signal wherever it pointed toward systems that could think rather than just process. That path led me to LangGraph, multi-agent orchestration, semantic layers, and building tools that close the gap between raw data and useful decisions. Most recently I was a Data Science Intern at Ascension's Data Science Institute, where I built a governed semantic layer and the AI guardrails that keep a conversational analytics assistant grounded in real numbers."}
