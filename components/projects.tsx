@@ -26,6 +26,15 @@ const projects: Project[] = [
     badge: "Internship · Ascension (ADSi)",
   },
   {
+    title: "FinPulseAI",
+    year: "2026",
+    description: "Plain-English financial health of 20 US public companies, read straight from their SEC filings. Ask by text or voice and get a verdict card (Healthy, Watch, or At risk) built by a LangGraph pipeline: bull and bear agents, a judge sampled five times and majority-voted, and a code verifier that checks every number against the warehouse before it is shown. Airflow loads SEC EDGAR, yfinance, and Tavily news into Snowflake, where dbt builds a star schema with 134 data tests. Deployed on AWS EC2; blocked 15 of 15 red-team attacks at about $0.02 per verdict.",
+    tags: ["LangGraph", "Claude", "MCP", "Airflow", "Snowflake", "dbt", "FastAPI", "Streamlit", "AWS EC2"],
+    href: "https://github.com/groupnumber1/FinPulseAI",
+    image: "/projects/finpulseai.png",
+    live: null,
+  },
+  {
     title: "Prompt2Mesh",
     year: "2025",
     description: "Multi-agent AI platform on AWS EKS. Type a plain-English sentence and receive a fully modeled, editable 3D Blender file. LangGraph orchestrates the planning, MCP connects agents directly to Blender's tool API, and Claude Vision scores each modeling step from 1 to 10, self-correcting until quality thresholds are met. Reduced manual modeling effort by 60%.",
